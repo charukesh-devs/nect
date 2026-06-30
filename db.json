@@ -1,0 +1,129 @@
+{
+  "users": [
+    {
+      "id": "u_hy2ysgvo8",
+      "name": "Dr. Raymond Vance",
+      "email": "chief.reviewer@example.com",
+      "passwordHash": "321drowssapomed",
+      "role": "reviewer",
+      "createdAt": "2026-06-30T07:05:04.277Z"
+    },
+    {
+      "id": "u_klh1ygpns",
+      "name": "Jane Doe",
+      "email": "jane.applicant@example.com",
+      "passwordHash": "321drowssapomed",
+      "role": "applicant",
+      "createdAt": "2026-06-30T07:05:25.805Z"
+    }
+  ],
+  "grants": [
+    {
+      "id": "g1",
+      "title": "Eco-Innovation Planet Catalyst",
+      "description": "Supporting grassroots sustainability projects, plastic recycling improvements, community energy initiatives, and biodiversity restoration efforts.",
+      "sponsor": "Green Horizon Foundation",
+      "category": "Environment",
+      "budget": 25000,
+      "deadline": "2026-12-15",
+      "eligibility": [
+        "Local NGOs",
+        "Community collectives",
+        "Student research groups",
+        "Early-stage startups"
+      ],
+      "questions": [
+        {
+          "id": "q1_1",
+          "label": "Describe your environmental project and its primary objective",
+          "type": "long",
+          "placeholder": "Detail your goals, methods, and direct environmental impact...",
+          "required": true
+        },
+        {
+          "id": "q1_2",
+          "label": "What is your target timeline and action plan?",
+          "type": "long",
+          "placeholder": "Provide key phases of implementation...",
+          "required": true
+        },
+        {
+          "id": "q1_3",
+          "label": "Requested budget distribution breakdown",
+          "type": "long",
+          "placeholder": "How will the funds be used? (e.g. materials, transport, labor)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Tech For Good Civic Tech Grant",
+      "description": "Equity-free funding for software projects addressing global inequalities, accessibility gaps, open source civic tools, or local mutual aid systems.",
+      "sponsor": "FutureLabs Philanthropy",
+      "category": "Technology",
+      "budget": 50000,
+      "deadline": "2026-11-01",
+      "eligibility": [
+        "Independent open-source developers",
+        "Social entrepreneurs",
+        "Non-profit tech labs"
+      ],
+      "questions": [
+        {
+          "id": "q2_1",
+          "label": "What civic or accessibility issue does your software solve?",
+          "type": "long",
+          "placeholder": "Describe the specific friction or social problem and how your solution targets it...",
+          "required": true
+        },
+        {
+          "id": "q2_2",
+          "label": "What is your open-source strategy and tech stack?",
+          "type": "long",
+          "placeholder": "Specify repository hosting, licensing, and languages/frameworks...",
+          "required": true
+        },
+        {
+          "id": "q2_3",
+          "label": "Target number of users or community beneficiaries in Year 1",
+          "type": "number",
+          "placeholder": "Estimate total direct users...",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Cultural Heritage Arts Revival Fund",
+      "description": "Providing resources to physical and digital art initiatives dedicated to documenting, archiving, or reviving endangered cultural heritage or local history.",
+      "sponsor": "Global Heritage League",
+      "category": "Arts & Culture",
+      "budget": 15000,
+      "deadline": "2026-10-10",
+      "eligibility": [
+        "Individual artists",
+        "Art historians",
+        "Local historical societies",
+        "Indigenous-led organizations"
+      ],
+      "questions": [
+        {
+          "id": "q3_1",
+          "label": "What cultural heritage art forms, practices, or history are you preserving?",
+          "type": "long",
+          "placeholder": "Provide context on the background and significance of your project...",
+          "required": true
+        },
+        {
+          "id": "q3_2",
+          "label": "Describe the final exhibition, archive, or output of this work",
+          "type": "long",
+          "placeholder": "How will the community access or view the finished art or archive?",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "applications": []
+}

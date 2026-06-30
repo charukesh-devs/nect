@@ -1,0 +1,6 @@
+{
+  "name": "Grant Application Portal",
+  "description": "A full-stack grant application platform featuring login, signup, logout, and application submissions powered by an Express and JSON-based database backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
