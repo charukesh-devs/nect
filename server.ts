@@ -582,17 +582,29 @@ function generateOfflineMockReview(app: Application) {
 // -------------------------------------------------------------------------
 // Vite / Static Assets Mounting
 // -------------------------------------------------------------------------
+// -------------------------------------------------------------------------
+// Vite / Static Assets Mounting
+// -------------------------------------------------------------------------
 async function startServer() {
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({
       server: { middlewareMode: true },
-      appType: "spa",
+      appType: "custom", // Change "spa" to "custom" to handle API requests safely
     });
-    app.use(vite.middlewares);
+    
+    // Ensure API endpoints are matched before passing requests to Vite's middleware
+    app.use((req, res, next) => {
+      if (req.path.startsWith('/api')) {
+        return next();
+      }
+      vite.middlewares(req, res, next);
+    });
   } else {
     const distPath = path.join(process.cwd(), "dist");
     app.use(express.static(distPath));
-    app.get("*", (req, res) => {
+    
+    // Catch-all ONLY for non-API routes
+    app.get(/^\/(?!api).*/, (req, res) => {
       res.sendFile(path.join(distPath, "index.html"));
     });
   }
